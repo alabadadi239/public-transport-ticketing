@@ -62,6 +62,6 @@ plan:
         - emulated-contract-publish:
             contract-name: discount-registry
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
-            path: contracts/discount-registry.clar
+            path: "contracts\\discount-registry.clar"
             clarity-version: 1
-      epoch: "2.1"
+      epoch: "2.05"
